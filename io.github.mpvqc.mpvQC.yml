@@ -350,3 +350,6 @@ modules:
         tag: 1.0.0
         commit: 0fd61bdf8472b3718832aa94cbb05f1086466594
         disable-shallow-clone: true # required for stamping version info
+        x-checker-data:
+          type: git
+          tag-pattern: ^([\d.]+)$
