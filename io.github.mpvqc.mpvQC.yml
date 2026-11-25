@@ -59,8 +59,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/openresty/luajit2.git
-        tag: v2.1-20261107
-        commit: a9381a0912c2423a51fb1986d2d6f19ca9e8daed
+        tag: v2.1-20261117
+        commit: 2769af8852a4b32687dfdfc55040c4cb4e6a8417
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.-]+)$
@@ -325,8 +325,8 @@ modules:
           url-query: .assets[] | select(.name == "just-" + $version + "-x86_64-unknown-linux-musl.tar.gz") | .browser_download_url
           timestamp-query: .published_at
       - type: archive
-        url: https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-unknown-linux-musl.tar.gz
-        sha256: 61fb26dabc4f0cf1d050fc6c67d40e43e4fae2994af21ebc1e050b233bf2b5ed
+        url: https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-musl.tar.gz
+        sha256: 5597970380083a340b7983af05a84824b4db1c62b7059c796935b7fd6dc95fd2
         strip-components: 1
         dest: build-tools
         x-checker-data:
